@@ -38,15 +38,15 @@ Kirigami.OverlayDrawer {
     
     property var checkedSidebarItem: monthViewButton
 
-    function currentSelectedDate() {
-        var currentItem = pageStack.currentItem;
-        if (currentItem && currentItem.hasOwnProperty("selectedDate") && !isNaN(currentItem.selectedDate)) {
-            return new Date(currentItem.selectedDate);
-        }
+    property date lastSelectedDate: Calindori.CalendarController.localSystemDateTime()
 
-        return Calindori.CalendarController.localSystemDateTime();
+    function saveSelectedDate() {
+        var rootPage = pageStack.depth > 0 ? pageStack.get(0) : null;
+        if (rootPage && rootPage.hasOwnProperty("selectedDate") && !isNaN(rootPage.selectedDate)) {
+            lastSelectedDate = new Date(rootPage.selectedDate);
+        }
     }
-    
+
     contentItem: ColumnLayout {
         spacing: 0
         
@@ -94,9 +94,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
-                    var selectedDate = drawer.currentSelectedDate();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
-                    pageStack.push(monthView, { selectedDate: selectedDate });
+                    pageStack.push(monthView, { selectedDate: drawer.lastSelectedDate });
                     
                     checkedSidebarItem = monthViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -118,9 +118,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
-                    var selectedDate = drawer.currentSelectedDate();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
-                    pageStack.push(weekView, { startDate: selectedDate } );
+                    pageStack.push(weekView, { startDate: drawer.lastSelectedDate } );
                     
                     checkedSidebarItem = weekViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -142,9 +142,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
-                    var selectedDate = drawer.currentSelectedDate();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
-                    pageStack.push(dayView, { selectedDate: selectedDate });
+                    pageStack.push(dayView, { selectedDate: drawer.lastSelectedDate });
                     
                     checkedSidebarItem = dayViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -166,9 +166,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
-                    var selectedDate = drawer.currentSelectedDate();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
-                    pageStack.push(incidenceView, { incidenceType: 1, filterMode: 9, incidenceStartDt: selectedDate });
+                    pageStack.push(incidenceView, { incidenceType: 1, filterMode: 9 });
                     
                     checkedSidebarItem = tasksListButton;
                     checked = Qt.binding(() => pageActive);
@@ -189,9 +189,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
-                    var selectedDate = drawer.currentSelectedDate();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
-                    pageStack.push(incidenceView, { incidenceType: 0, filterMode: 8, incidenceStartDt: selectedDate });
+                    pageStack.push(incidenceView, { incidenceType: 0, filterMode: 8 });
                     
                     checkedSidebarItem = eventsListButton;
                     checked = Qt.binding(() => pageActive);
@@ -265,6 +265,7 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    drawer.saveSelectedDate();
                     pageStack.clear();
                     pageStack.push(settingsPage);
                     

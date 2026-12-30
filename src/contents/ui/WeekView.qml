@@ -71,8 +71,9 @@ ListView {
     }
 
     onGoCurrentWeek: {
-        selectedWeekDate = firstDateOfWeek(startDate);
-        selectedDate = startDate;
+        var today = Calindori.CalendarController.localSystemDateTime();
+        selectedWeekDate = firstDateOfWeek(today);
+        selectedDate = today;
         currentIndex = selectedDate.getDay() >= fstDayOfWeek ? selectedDate.getDay() - fstDayOfWeek : 7 - (selectedDate.getDay() +  fstDayOfWeek)
     }
 
