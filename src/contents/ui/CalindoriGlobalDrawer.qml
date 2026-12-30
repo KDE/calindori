@@ -37,6 +37,15 @@ Kirigami.OverlayDrawer {
     handleVisible: applicationWindow().pageStack.depth <= 1 && applicationWindow().pageStack.layers.depth <= 1
     
     property var checkedSidebarItem: monthViewButton
+
+    function currentSelectedDate() {
+        var currentItem = pageStack.currentItem;
+        if (currentItem && currentItem.hasOwnProperty("selectedDate") && !isNaN(currentItem.selectedDate)) {
+            return new Date(currentItem.selectedDate);
+        }
+
+        return Calindori.CalendarController.localSystemDateTime();
+    }
     
     contentItem: ColumnLayout {
         spacing: 0
@@ -85,8 +94,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    var selectedDate = drawer.currentSelectedDate();
                     pageStack.clear();
-                    pageStack.push(monthView);
+                    pageStack.push(monthView, { selectedDate: selectedDate });
                     
                     checkedSidebarItem = monthViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -108,8 +118,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    var selectedDate = drawer.currentSelectedDate();
                     pageStack.clear();
-                    pageStack.push(weekView, { startDate: Calindori.CalendarController.localSystemDateTime() } );
+                    pageStack.push(weekView, { startDate: selectedDate } );
                     
                     checkedSidebarItem = weekViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -131,8 +142,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    var selectedDate = drawer.currentSelectedDate();
                     pageStack.clear();
-                    pageStack.push(dayView);
+                    pageStack.push(dayView, { selectedDate: selectedDate });
                     
                     checkedSidebarItem = dayViewButton;
                     checked = Qt.binding(() => pageActive);
@@ -154,8 +166,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    var selectedDate = drawer.currentSelectedDate();
                     pageStack.clear();
-                    pageStack.push(incidenceView, { incidenceType: 1, filterMode: 9 });
+                    pageStack.push(incidenceView, { incidenceType: 1, filterMode: 9, incidenceStartDt: selectedDate });
                     
                     checkedSidebarItem = tasksListButton;
                     checked = Qt.binding(() => pageActive);
@@ -176,8 +189,9 @@ Kirigami.OverlayDrawer {
                 
                 onClicked: {
                     popExtraLayers();
+                    var selectedDate = drawer.currentSelectedDate();
                     pageStack.clear();
-                    pageStack.push(incidenceView, { incidenceType: 0, filterMode: 8 });
+                    pageStack.push(incidenceView, { incidenceType: 0, filterMode: 8, incidenceStartDt: selectedDate });
                     
                     checkedSidebarItem = eventsListButton;
                     checked = Qt.binding(() => pageActive);

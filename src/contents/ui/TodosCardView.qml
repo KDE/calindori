@@ -66,7 +66,7 @@ Kirigami.ScrollablePage {
                     text: i18n("Edit")
                     icon.name: "editor"
 
-                    onTriggered: pageStack.push(todoEditor, { startDt: model.dtstart, uid: model.uid, incidenceData: model })
+                    onTriggered: pageStack.push(todoEditor, { startDt: new Date(cardDelegate.dataModel.dtstart), uid: cardDelegate.dataModel.uid, incidenceData: cardDelegate.dataModel })
                 }
             ]
         }

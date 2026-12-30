@@ -13,6 +13,8 @@ Kirigami.ScrollablePage {
 
     property bool wideScreen
 
+    property alias selectedDate: dayView.selectedDate
+
     title: dayView.selectedDate.toLocaleDateString(_appLocale, Locale.ShortFormat)
 
     actions: [
@@ -49,3 +51,4 @@ Kirigami.ScrollablePage {
         }
     }
 }
+

@@ -105,7 +105,7 @@ ListView {
                 text: i18n("Create Event")
 
                 onTriggered: {
-                    var eventDt = selectedDate;
+                    var eventDt = new Date(selectedDate);
                     eventDt.setHours(index);
                     eventDt.setMinutes(0);
                     eventDt.setSeconds(0);
@@ -118,7 +118,7 @@ ListView {
                 text: i18n("Create Task")
 
                 onTriggered: {
-                    var todoDt = selectedDate;
+                    var todoDt = new Date(selectedDate);
                     todoDt.setHours(index);
                     todoDt.setMinutes(0);
                     todoDt.setSeconds(0);

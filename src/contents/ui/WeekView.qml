@@ -14,7 +14,7 @@ ListView {
     id: root
 
     property int fstDayOfWeek: _appLocale.firstDayOfWeek
-    property date startDate
+    property date startDate: Calindori.CalendarController.localSystemDateTime()
     property date selectedWeekDate: firstDateOfWeek(startDate)
     property date selectedDate: startDate
     property var cal
@@ -33,7 +33,7 @@ ListView {
 
     function firstDateOfWeek(inputDate)
     {
-        var t = inputDate;
+        var t = new Date(inputDate);
         t.setDate(inputDate.getDate() - inputDate.getDay() + (inputDate.getDay() >= fstDayOfWeek ? fstDayOfWeek : fstDayOfWeek-7));
         t.setHours(inputDate.getHours())
         t.setMinutes(0);
@@ -52,7 +52,7 @@ ListView {
 
     function moveDate(startDt, offset)
     {
-        var movedDt = startDt;
+        var movedDt = new Date(startDt);
         movedDt.setDate(startDt.getDate() + offset);
 
         return movedDt;
@@ -90,7 +90,7 @@ ListView {
 
         property var weekDay: model.index
         property var itemDate: {
-                    var dt = root.selectedWeekDate;
+                    var dt = new Date(root.selectedWeekDate);
                     dt.setDate(dt.getDate() + index);
                     dt.setHours(dt.getHours() + 1);
                     dt.setMinutes(0);

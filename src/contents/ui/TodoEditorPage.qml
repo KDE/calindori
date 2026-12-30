@@ -62,6 +62,18 @@ Kirigami.Page {
                     selectorTitle: i18n("Start Date")
                     invalidDateStr: "-"
                     Layout.fillWidth: true
+
+                    Component.onCompleted: {
+                        if (root.incidenceData && root.incidenceData.validStartDt) {
+                            selectorDate = new Date(root.incidenceData.dtstart);
+                        }
+                        else if (root.incidenceData == undefined && root.startDt != undefined && !isNaN(root.startDt)) {
+                            selectorDate = new Date(root.startDt);
+                        }
+                        else {
+                            selectorDate = new Date("invalid");
+                        }
+                    }
                 }
 
                 TimeSelectorButton {
@@ -111,7 +123,7 @@ Kirigami.Page {
                             selectorDate = root.incidenceData.due;
                         }
                         else if (root.incidenceData == undefined && (root.startDt != undefined) && !isNaN(root.startDt)) {
-                            var t = root.startDt;
+                            var t = new Date(root.startDt);
                             t.setHours(root.startHour);
                             t.setMinutes(root.startMinute);
                             t.setSeconds(0);

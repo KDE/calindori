@@ -39,7 +39,18 @@ Kirigami.ScrollablePage {
             text: (incidenceType === 0) ? i18n("Create Event") : i18n("Create Task")
             onTriggered: {
                 var currentDt = Calindori.CalendarController.localSystemDateTime();
-                var lStartDt = (incidenceType == 0 && (incidenceStartDt == null || isNaN(incidenceStartDt))) ? new Date(currentDt.getTime() - currentDt.getMinutes()*60000 + 3600000) : incidenceStartDt;
+                var lStartDt;
+
+                if (incidenceStartDt != undefined && !isNaN(incidenceStartDt)) {
+                    lStartDt = new Date(incidenceStartDt);
+                }
+                else if (incidenceType == 0) {
+                    lStartDt = new Date(currentDt.getTime() - currentDt.getMinutes()*60000 + 3600000);
+                }
+                else {
+                    lStartDt = new Date(currentDt);
+                }
+
                 pageStack.push(incidenceType == 0 ? eventEditor : todoEditor, { startDt: lStartDt } );
             }
         },
