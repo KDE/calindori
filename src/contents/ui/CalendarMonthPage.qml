@@ -63,6 +63,8 @@ Kirigami.Page {
             onTriggered: calendarMonthView.goToday()
         },
         Kirigami.Action {
+            id: tasksAction
+
             icon.name: "view-calendar-tasks"
             text: i18n("Tasks")
 
@@ -73,6 +75,8 @@ Kirigami.Page {
             }
         },
         Kirigami.Action {
+            id: eventsAction
+
             icon.name: "tag-events"
             text: i18n("Events")
 
@@ -87,7 +91,7 @@ Kirigami.Page {
     Component.onCompleted: {
         if(loadWithAction >= 0)
         {
-            contextualActions[loadWithAction].trigger();
+            (loadWithAction === 0 ? tasksAction : eventsAction).trigger();
         }
     }
 
