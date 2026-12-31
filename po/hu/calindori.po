@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calindori\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-31 01:03+0000\n"
 "PO-Revision-Date: 2024-07-07 15:06+0200\n"
 "Last-Translator: Kristof Kiszel <ulysses@fsf.hu>\n"
 "Language-Team: Hungarian <kde-l10n-hu@kde.org>\n"
@@ -168,7 +168,7 @@ msgstr "Hozzáadás"
 #: contents/ui/AttendeeEditor.qml:128 contents/ui/AttendeePicker.qml:128
 #: contents/ui/CalendarEditor.qml:151 contents/ui/EventEditorPage.qml:232
 #: contents/ui/EventsCardView.qml:117 contents/ui/IncidencePage.qml:83
-#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:222
+#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:234
 #: contents/ui/TodosCardView.qml:110
 #, kde-format
 msgid "Cancel"
@@ -256,7 +256,7 @@ msgid "Name:"
 msgstr "Név:"
 
 #: contents/ui/CalendarEditor.qml:107 contents/ui/EventEditorPage.qml:209
-#: contents/ui/TodoEditorPage.qml:199
+#: contents/ui/TodoEditorPage.qml:211
 #, kde-format
 msgid "Save"
 msgstr "Mentés"
@@ -271,90 +271,90 @@ msgstr "Előző"
 msgid "Next"
 msgstr "Következő"
 
-#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:33
+#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:35
 #, kde-format
 msgid "Today"
 msgstr "Ma"
 
-#: contents/ui/CalendarMonthPage.qml:67 contents/ui/IncidenceListView.qml:30
+#: contents/ui/CalendarMonthPage.qml:69 contents/ui/IncidenceListView.qml:30
 #: contents/ui/TodosCardView.qml:19
 #, kde-format
 msgid "Tasks"
 msgstr "Feladatok"
 
-#: contents/ui/CalendarMonthPage.qml:77 contents/ui/EventsCardView.qml:19
+#: contents/ui/CalendarMonthPage.qml:81 contents/ui/EventsCardView.qml:19
 #: contents/ui/IncidenceListView.qml:30 contents/ui/SettingsPage.qml:88
 #, kde-format
 msgid "Events"
 msgstr "Események"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:54
-#: contents/ui/CalindoriGlobalDrawer.qml:64
+#: contents/ui/CalindoriGlobalDrawer.qml:63
+#: contents/ui/CalindoriGlobalDrawer.qml:73
 #, kde-format
 msgid "Calendar"
 msgstr "Naptár"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:81
+#: contents/ui/CalindoriGlobalDrawer.qml:90
 #, kde-format
 msgid "Month View"
 msgstr "Havi nézet"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:104
+#: contents/ui/CalindoriGlobalDrawer.qml:114
 #, kde-format
 msgid "Week View"
 msgstr "Heti nézet"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:127
+#: contents/ui/CalindoriGlobalDrawer.qml:138
 #, kde-format
 msgid "Day View"
 msgstr "Napi nézet"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:150
+#: contents/ui/CalindoriGlobalDrawer.qml:162
 #, kde-format
 msgid "Tasks List"
 msgstr "Feladatlista"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:172
+#: contents/ui/CalindoriGlobalDrawer.qml:185
 #, kde-format
 msgid "Events List"
 msgstr "Eseménylista"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:198 contents/ui/SettingsPage.qml:50
+#: contents/ui/CalindoriGlobalDrawer.qml:212 contents/ui/SettingsPage.qml:50
 #, kde-format
 msgid "Calendars"
 msgstr "Naptárak"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:229
+#: contents/ui/CalindoriGlobalDrawer.qml:243
 #: contents/ui/ManageCalendarsPage.qml:75
 #, kde-format
 msgid "Calendar %1 has been activated"
 msgstr "A(z) %1 naptárat aktiválták"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:247 contents/ui/SettingsPage.qml:19
+#: contents/ui/CalindoriGlobalDrawer.qml:261 contents/ui/SettingsPage.qml:19
 #, kde-format
 msgid "Settings"
 msgstr "Beállítások"
 
-#: contents/ui/DayPage.qml:21
+#: contents/ui/DayPage.qml:23
 #, kde-format
 msgid "Previous day"
 msgstr "Előző nap"
 
-#: contents/ui/DayPage.qml:27
+#: contents/ui/DayPage.qml:29
 #, kde-format
 msgid "Next day"
 msgstr "Következő nap"
 
 #: contents/ui/DayView.qml:105 contents/ui/EventEditorPage.qml:44
 #: contents/ui/EventsCardView.qml:30 contents/ui/IncidenceListView.qml:39
-#: contents/ui/WeekView.qml:153
+#: contents/ui/WeekView.qml:154
 #, kde-format
 msgid "Create Event"
 msgstr "Esemény létrehozása"
 
 #: contents/ui/DayView.qml:118 contents/ui/IncidenceListView.qml:39
 #: contents/ui/TodoEditorPage.qml:33 contents/ui/TodosCardView.qml:28
-#: contents/ui/WeekView.qml:160
+#: contents/ui/WeekView.qml:161
 #, kde-format
 msgid "Create Task"
 msgstr "Feladat létrehozása"
@@ -374,7 +374,7 @@ msgstr "Kezdés:"
 msgid "Start Date"
 msgstr "Kezdő dátum"
 
-#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:73
+#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:85
 #, kde-format
 msgid "Start Time"
 msgstr "Kezdési idő"
@@ -404,12 +404,12 @@ msgstr "Egész napos"
 msgid "Repeat:"
 msgstr "Ismétlődés:"
 
-#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:170
+#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:182
 #, kde-format
 msgid "Details"
 msgstr "Részletek"
 
-#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:174
+#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:186
 #, kde-format
 msgid "Reminders"
 msgstr "Emlékeztetők"
@@ -749,22 +749,22 @@ msgstr "Emlékeztető az esemény előtt (perc)"
 msgid "Add reminder to new events"
 msgstr "Emlékeztető hozzáadása új eseményekhez"
 
-#: contents/ui/TodoEditorPage.qml:96
+#: contents/ui/TodoEditorPage.qml:108
 #, kde-format
 msgid "Due:"
 msgstr "Esedékesség:"
 
-#: contents/ui/TodoEditorPage.qml:104
+#: contents/ui/TodoEditorPage.qml:116
 #, kde-format
 msgid "Due Date"
 msgstr "Határidő"
 
-#: contents/ui/TodoEditorPage.qml:132
+#: contents/ui/TodoEditorPage.qml:144
 #, kde-format
 msgid "Due Time"
 msgstr "Határidő (időpont)"
 
-#: contents/ui/TodoEditorPage.qml:156
+#: contents/ui/TodoEditorPage.qml:168
 #, kde-format
 msgid "All day:"
 msgstr "Egész napos:"
@@ -784,17 +784,17 @@ msgstr "Nincsenek tervezett feladatok"
 msgid "Task %1 will be deleted"
 msgstr "A(z) %1 feladat törlésre kerül"
 
-#: contents/ui/WeekPage.qml:22
+#: contents/ui/WeekPage.qml:23
 #, kde-format
 msgid "Previous week"
 msgstr "Előző hét"
 
-#: contents/ui/WeekPage.qml:28
+#: contents/ui/WeekPage.qml:29
 #, kde-format
 msgid "Next week"
 msgstr "Következő hét"
 
-#: contents/ui/WeekPage.qml:34
+#: contents/ui/WeekPage.qml:35
 #, kde-format
 msgid "Current Week"
 msgstr "Jelenlegi hét"

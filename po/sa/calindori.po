@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calindori\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-31 01:03+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -163,7 +163,7 @@ msgstr "संयोजयति"
 #: contents/ui/AttendeeEditor.qml:128 contents/ui/AttendeePicker.qml:128
 #: contents/ui/CalendarEditor.qml:151 contents/ui/EventEditorPage.qml:232
 #: contents/ui/EventsCardView.qml:117 contents/ui/IncidencePage.qml:83
-#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:222
+#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:234
 #: contents/ui/TodosCardView.qml:110
 #, kde-format
 msgid "Cancel"
@@ -247,7 +247,7 @@ msgid "Name:"
 msgstr "नामः:"
 
 #: contents/ui/CalendarEditor.qml:107 contents/ui/EventEditorPage.qml:209
-#: contents/ui/TodoEditorPage.qml:199
+#: contents/ui/TodoEditorPage.qml:211
 #, kde-format
 msgid "Save"
 msgstr "रक्ष्"
@@ -262,90 +262,90 @@ msgstr "पूर्वतनम्‌"
 msgid "Next"
 msgstr "अग्रिम"
 
-#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:33
+#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:35
 #, kde-format
 msgid "Today"
 msgstr "अद्य"
 
-#: contents/ui/CalendarMonthPage.qml:67 contents/ui/IncidenceListView.qml:30
+#: contents/ui/CalendarMonthPage.qml:69 contents/ui/IncidenceListView.qml:30
 #: contents/ui/TodosCardView.qml:19
 #, kde-format
 msgid "Tasks"
 msgstr "कार्याणि"
 
-#: contents/ui/CalendarMonthPage.qml:77 contents/ui/EventsCardView.qml:19
+#: contents/ui/CalendarMonthPage.qml:81 contents/ui/EventsCardView.qml:19
 #: contents/ui/IncidenceListView.qml:30 contents/ui/SettingsPage.qml:88
 #, kde-format
 msgid "Events"
 msgstr "घटनाः"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:54
-#: contents/ui/CalindoriGlobalDrawer.qml:64
+#: contents/ui/CalindoriGlobalDrawer.qml:63
+#: contents/ui/CalindoriGlobalDrawer.qml:73
 #, kde-format
 msgid "Calendar"
 msgstr "पञ्चाङ्गम्"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:81
+#: contents/ui/CalindoriGlobalDrawer.qml:90
 #, kde-format
 msgid "Month View"
 msgstr "मासदृश्यम्"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:104
+#: contents/ui/CalindoriGlobalDrawer.qml:114
 #, kde-format
 msgid "Week View"
 msgstr "सप्ताहदृश्यम्"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:127
+#: contents/ui/CalindoriGlobalDrawer.qml:138
 #, kde-format
 msgid "Day View"
 msgstr "दिवसदृश्यम्"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:150
+#: contents/ui/CalindoriGlobalDrawer.qml:162
 #, kde-format
 msgid "Tasks List"
 msgstr "कार्यसूची"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:172
+#: contents/ui/CalindoriGlobalDrawer.qml:185
 #, kde-format
 msgid "Events List"
 msgstr "घटनासूची"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:198 contents/ui/SettingsPage.qml:50
+#: contents/ui/CalindoriGlobalDrawer.qml:212 contents/ui/SettingsPage.qml:50
 #, kde-format
 msgid "Calendars"
 msgstr "पञ्चाङ्गाः"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:229
+#: contents/ui/CalindoriGlobalDrawer.qml:243
 #: contents/ui/ManageCalendarsPage.qml:75
 #, kde-format
 msgid "Calendar %1 has been activated"
 msgstr "पञ्चाङ्ग %1 सक्रियः अभवत्"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:247 contents/ui/SettingsPage.qml:19
+#: contents/ui/CalindoriGlobalDrawer.qml:261 contents/ui/SettingsPage.qml:19
 #, kde-format
 msgid "Settings"
 msgstr "सेटिंग्स्"
 
-#: contents/ui/DayPage.qml:21
+#: contents/ui/DayPage.qml:23
 #, kde-format
 msgid "Previous day"
 msgstr "पूर्वदिनम्"
 
-#: contents/ui/DayPage.qml:27
+#: contents/ui/DayPage.qml:29
 #, kde-format
 msgid "Next day"
 msgstr "परदिने"
 
 #: contents/ui/DayView.qml:105 contents/ui/EventEditorPage.qml:44
 #: contents/ui/EventsCardView.qml:30 contents/ui/IncidenceListView.qml:39
-#: contents/ui/WeekView.qml:153
+#: contents/ui/WeekView.qml:154
 #, kde-format
 msgid "Create Event"
 msgstr "इवेण्ट् रचयन्तु"
 
 #: contents/ui/DayView.qml:118 contents/ui/IncidenceListView.qml:39
 #: contents/ui/TodoEditorPage.qml:33 contents/ui/TodosCardView.qml:28
-#: contents/ui/WeekView.qml:160
+#: contents/ui/WeekView.qml:161
 #, kde-format
 msgid "Create Task"
 msgstr "कार्य रचयतु"
@@ -365,7 +365,7 @@ msgstr "प्रारंभः:"
 msgid "Start Date"
 msgstr "प्रारम्भ तिथि"
 
-#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:73
+#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:85
 #, kde-format
 msgid "Start Time"
 msgstr "प्रारम्भ समय"
@@ -395,12 +395,12 @@ msgstr "सर्वं दिवसम्"
 msgid "Repeat:"
 msgstr "परिहरन:"
 
-#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:170
+#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:182
 #, kde-format
 msgid "Details"
 msgstr "वर्णन"
 
-#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:174
+#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:186
 #, kde-format
 msgid "Reminders"
 msgstr "स्मरणम्"
@@ -740,22 +740,22 @@ msgstr "आयोजनात् पूर्वं स्मरणं कुर
 msgid "Add reminder to new events"
 msgstr "नूतनघटनासु स्मारकं योजयन्तु"
 
-#: contents/ui/TodoEditorPage.qml:96
+#: contents/ui/TodoEditorPage.qml:108
 #, kde-format
 msgid "Due:"
 msgstr "देय:"
 
-#: contents/ui/TodoEditorPage.qml:104
+#: contents/ui/TodoEditorPage.qml:116
 #, kde-format
 msgid "Due Date"
 msgstr "द्वे तिथौ"
 
-#: contents/ui/TodoEditorPage.qml:132
+#: contents/ui/TodoEditorPage.qml:144
 #, kde-format
 msgid "Due Time"
 msgstr "नियत समय"
 
-#: contents/ui/TodoEditorPage.qml:156
+#: contents/ui/TodoEditorPage.qml:168
 #, kde-format
 msgid "All day:"
 msgstr "सर्वं दिवसं :"
@@ -775,17 +775,17 @@ msgstr "न कार्याणि निर्धारितानि"
 msgid "Task %1 will be deleted"
 msgstr "कार्य %1 विलोप्यते"
 
-#: contents/ui/WeekPage.qml:22
+#: contents/ui/WeekPage.qml:23
 #, kde-format
 msgid "Previous week"
 msgstr "पूर्वसप्ताहः"
 
-#: contents/ui/WeekPage.qml:28
+#: contents/ui/WeekPage.qml:29
 #, kde-format
 msgid "Next week"
 msgstr "अग्रिमे सप्ताहे"
 
-#: contents/ui/WeekPage.qml:34
+#: contents/ui/WeekPage.qml:35
 #, kde-format
 msgid "Current Week"
 msgstr "वर्तमान सप्ताह"

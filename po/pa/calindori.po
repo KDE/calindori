@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calindori\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-31 01:03+0000\n"
 "PO-Revision-Date: 2021-05-01 23:36-0700\n"
 "Last-Translator: A S Alam <aalam@satluj.org>\n"
 "Language-Team: Punjabi <punjabi-users@lists.sf.net>\n"
@@ -161,7 +161,7 @@ msgstr "ਜੋੜੋ"
 #: contents/ui/AttendeeEditor.qml:128 contents/ui/AttendeePicker.qml:128
 #: contents/ui/CalendarEditor.qml:151 contents/ui/EventEditorPage.qml:232
 #: contents/ui/EventsCardView.qml:117 contents/ui/IncidencePage.qml:83
-#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:222
+#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:234
 #: contents/ui/TodosCardView.qml:110
 #, kde-format
 msgid "Cancel"
@@ -246,7 +246,7 @@ msgid "Name:"
 msgstr "ਨਾਂ:"
 
 #: contents/ui/CalendarEditor.qml:107 contents/ui/EventEditorPage.qml:209
-#: contents/ui/TodoEditorPage.qml:199
+#: contents/ui/TodoEditorPage.qml:211
 #, kde-format
 msgid "Save"
 msgstr "ਸੰਭਾਲੋ"
@@ -261,96 +261,96 @@ msgstr "ਪਿੱਛੇ"
 msgid "Next"
 msgstr "ਅੱਗੇ"
 
-#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:33
+#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:35
 #, kde-format
 msgid "Today"
 msgstr "ਅੱਜ"
 
-#: contents/ui/CalendarMonthPage.qml:67 contents/ui/IncidenceListView.qml:30
+#: contents/ui/CalendarMonthPage.qml:69 contents/ui/IncidenceListView.qml:30
 #: contents/ui/TodosCardView.qml:19
 #, kde-format
 msgid "Tasks"
 msgstr "ਕੰਮ"
 
-#: contents/ui/CalendarMonthPage.qml:77 contents/ui/EventsCardView.qml:19
+#: contents/ui/CalendarMonthPage.qml:81 contents/ui/EventsCardView.qml:19
 #: contents/ui/IncidenceListView.qml:30 contents/ui/SettingsPage.qml:88
 #, kde-format
 msgid "Events"
 msgstr "ਸਮਾਗਮ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:54
-#: contents/ui/CalindoriGlobalDrawer.qml:64
+#: contents/ui/CalindoriGlobalDrawer.qml:63
+#: contents/ui/CalindoriGlobalDrawer.qml:73
 #, fuzzy, kde-format
 #| msgid "Calendar:"
 msgid "Calendar"
 msgstr "ਕੈਲੰਡਰ:"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:81
+#: contents/ui/CalindoriGlobalDrawer.qml:90
 #, fuzzy, kde-format
 #| msgid "Month"
 msgid "Month View"
 msgstr "ਮਹੀਨਾ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:104
+#: contents/ui/CalindoriGlobalDrawer.qml:114
 #, fuzzy, kde-format
 #| msgid "View"
 msgid "Week View"
 msgstr "ਵੇਖੋ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:127
+#: contents/ui/CalindoriGlobalDrawer.qml:138
 #, fuzzy, kde-format
 #| msgid "View"
 msgid "Day View"
 msgstr "ਵੇਖੋ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:150
+#: contents/ui/CalindoriGlobalDrawer.qml:162
 #, fuzzy, kde-format
 #| msgid "Tasks"
 msgid "Tasks List"
 msgstr "ਕੰਮ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:172
+#: contents/ui/CalindoriGlobalDrawer.qml:185
 #, fuzzy, kde-format
 #| msgid "Events"
 msgid "Events List"
 msgstr "ਸਮਾਗਮ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:198 contents/ui/SettingsPage.qml:50
+#: contents/ui/CalindoriGlobalDrawer.qml:212 contents/ui/SettingsPage.qml:50
 #, kde-format
 msgid "Calendars"
 msgstr "ਕੈਲੰਡਰ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:229
+#: contents/ui/CalindoriGlobalDrawer.qml:243
 #: contents/ui/ManageCalendarsPage.qml:75
 #, kde-format
 msgid "Calendar %1 has been activated"
 msgstr "ਕੈਲੰਡਰ %1 ਸਰਗਰਮ ਕੀਤਾ ਗਿਆ"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:247 contents/ui/SettingsPage.qml:19
+#: contents/ui/CalindoriGlobalDrawer.qml:261 contents/ui/SettingsPage.qml:19
 #, kde-format
 msgid "Settings"
 msgstr "ਸੈਟਿੰਗਾਂ"
 
-#: contents/ui/DayPage.qml:21
+#: contents/ui/DayPage.qml:23
 #, kde-format
 msgid "Previous day"
 msgstr "ਪਿਛਲਾ ਦਿਨ"
 
-#: contents/ui/DayPage.qml:27
+#: contents/ui/DayPage.qml:29
 #, kde-format
 msgid "Next day"
 msgstr "ਅਗਲਾ ਦਿਨ"
 
 #: contents/ui/DayView.qml:105 contents/ui/EventEditorPage.qml:44
 #: contents/ui/EventsCardView.qml:30 contents/ui/IncidenceListView.qml:39
-#: contents/ui/WeekView.qml:153
+#: contents/ui/WeekView.qml:154
 #, kde-format
 msgid "Create Event"
 msgstr "ਸਮਾਗਮ ਬਣਾਓ"
 
 #: contents/ui/DayView.qml:118 contents/ui/IncidenceListView.qml:39
 #: contents/ui/TodoEditorPage.qml:33 contents/ui/TodosCardView.qml:28
-#: contents/ui/WeekView.qml:160
+#: contents/ui/WeekView.qml:161
 #, kde-format
 msgid "Create Task"
 msgstr "ਕੰਮ ਬਣਾਓ"
@@ -370,7 +370,7 @@ msgstr "ਸ਼ੁਰੂ:"
 msgid "Start Date"
 msgstr "ਸ਼ੁਰੂ ਤਾਰੀਖ:"
 
-#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:73
+#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:85
 #, kde-format
 msgid "Start Time"
 msgstr "ਸ਼ੁਰੂ ਸਮਾਂ"
@@ -400,12 +400,12 @@ msgstr "ਸਾਰਾ ਦਿਨ"
 msgid "Repeat:"
 msgstr "ਦੁਹਰਾਓ:"
 
-#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:170
+#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:182
 #, kde-format
 msgid "Details"
 msgstr "ਵੇਰਵੇ"
 
-#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:174
+#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:186
 #, kde-format
 msgid "Reminders"
 msgstr "ਰਿਮਾਈਂਡਰ"
@@ -754,22 +754,22 @@ msgstr "ਸਮਾਗਮ ਤੋਂ ਪਹਿਲਾਂ ਯਾਦ ਕਰਵਾਓ (
 msgid "Add reminder to new events"
 msgstr "ਨਵੇਂ ਸਮਾਗਮਾਂ ਲਈ ਰਿਮਾਈਂਡਰ ਜੋੜੋ"
 
-#: contents/ui/TodoEditorPage.qml:96
+#: contents/ui/TodoEditorPage.qml:108
 #, kde-format
 msgid "Due:"
 msgstr "ਨਿਯਤ:"
 
-#: contents/ui/TodoEditorPage.qml:104
+#: contents/ui/TodoEditorPage.qml:116
 #, kde-format
 msgid "Due Date"
 msgstr "ਨਿਯਤ ਤਾਰੀਖ"
 
-#: contents/ui/TodoEditorPage.qml:132
+#: contents/ui/TodoEditorPage.qml:144
 #, kde-format
 msgid "Due Time"
 msgstr "ਨਿਯਤ ਸਮਾਂ"
 
-#: contents/ui/TodoEditorPage.qml:156
+#: contents/ui/TodoEditorPage.qml:168
 #, kde-format
 msgid "All day:"
 msgstr "ਸਾਰਾ ਦਿਨ:"
@@ -789,17 +789,17 @@ msgstr "ਕਿਸੇ ਕੰਮ ਦਾ ਸਮਾਂ ਨਿਯਤ ਨਹੀਂ ਹ
 msgid "Task %1 will be deleted"
 msgstr "%1 ਕੰਮ ਨੂੰ ਹਟਾਇਆ ਜਾਵੇਗਾ"
 
-#: contents/ui/WeekPage.qml:22
+#: contents/ui/WeekPage.qml:23
 #, kde-format
 msgid "Previous week"
 msgstr "ਪਿਛਲਾ ਹਫ਼ਤਾ"
 
-#: contents/ui/WeekPage.qml:28
+#: contents/ui/WeekPage.qml:29
 #, kde-format
 msgid "Next week"
 msgstr "ਅਗਲਾ ਹਫ਼ਤਾ"
 
-#: contents/ui/WeekPage.qml:34
+#: contents/ui/WeekPage.qml:35
 #, fuzzy, kde-format
 #| msgid "Current week"
 msgid "Current Week"

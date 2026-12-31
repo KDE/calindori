@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: calindori\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-31 01:03+0000\n"
 "PO-Revision-Date: 2026-05-09 15:48+0200\n"
 "Last-Translator: Łukasz Wojniłowicz <lukasz.wojnilowicz@gmail.com>\n"
 "Language-Team: pl\n"
@@ -168,7 +168,7 @@ msgstr "Dodaj"
 #: contents/ui/AttendeeEditor.qml:128 contents/ui/AttendeePicker.qml:128
 #: contents/ui/CalendarEditor.qml:151 contents/ui/EventEditorPage.qml:232
 #: contents/ui/EventsCardView.qml:117 contents/ui/IncidencePage.qml:83
-#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:222
+#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:234
 #: contents/ui/TodosCardView.qml:110
 #, kde-format
 msgid "Cancel"
@@ -254,7 +254,7 @@ msgid "Name:"
 msgstr "Nazwa:"
 
 #: contents/ui/CalendarEditor.qml:107 contents/ui/EventEditorPage.qml:209
-#: contents/ui/TodoEditorPage.qml:199
+#: contents/ui/TodoEditorPage.qml:211
 #, kde-format
 msgid "Save"
 msgstr "Zapisz"
@@ -269,90 +269,90 @@ msgstr "Poprzedni"
 msgid "Next"
 msgstr "Następny"
 
-#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:33
+#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:35
 #, kde-format
 msgid "Today"
 msgstr "Dzisiaj"
 
-#: contents/ui/CalendarMonthPage.qml:67 contents/ui/IncidenceListView.qml:30
+#: contents/ui/CalendarMonthPage.qml:69 contents/ui/IncidenceListView.qml:30
 #: contents/ui/TodosCardView.qml:19
 #, kde-format
 msgid "Tasks"
 msgstr "Zadania"
 
-#: contents/ui/CalendarMonthPage.qml:77 contents/ui/EventsCardView.qml:19
+#: contents/ui/CalendarMonthPage.qml:81 contents/ui/EventsCardView.qml:19
 #: contents/ui/IncidenceListView.qml:30 contents/ui/SettingsPage.qml:88
 #, kde-format
 msgid "Events"
 msgstr "Wydarzenia"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:54
-#: contents/ui/CalindoriGlobalDrawer.qml:64
+#: contents/ui/CalindoriGlobalDrawer.qml:63
+#: contents/ui/CalindoriGlobalDrawer.qml:73
 #, kde-format
 msgid "Calendar"
 msgstr "Kalendarz"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:81
+#: contents/ui/CalindoriGlobalDrawer.qml:90
 #, kde-format
 msgid "Month View"
 msgstr "Widok miesiąca"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:104
+#: contents/ui/CalindoriGlobalDrawer.qml:114
 #, kde-format
 msgid "Week View"
 msgstr "Widok tygodnia"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:127
+#: contents/ui/CalindoriGlobalDrawer.qml:138
 #, kde-format
 msgid "Day View"
 msgstr "Widok dni"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:150
+#: contents/ui/CalindoriGlobalDrawer.qml:162
 #, kde-format
 msgid "Tasks List"
 msgstr "Lista zadań"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:172
+#: contents/ui/CalindoriGlobalDrawer.qml:185
 #, kde-format
 msgid "Events List"
 msgstr "Lista wydarzeń"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:198 contents/ui/SettingsPage.qml:50
+#: contents/ui/CalindoriGlobalDrawer.qml:212 contents/ui/SettingsPage.qml:50
 #, kde-format
 msgid "Calendars"
 msgstr "Kalendarze"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:229
+#: contents/ui/CalindoriGlobalDrawer.qml:243
 #: contents/ui/ManageCalendarsPage.qml:75
 #, kde-format
 msgid "Calendar %1 has been activated"
 msgstr "Włączono kalendarz %1"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:247 contents/ui/SettingsPage.qml:19
+#: contents/ui/CalindoriGlobalDrawer.qml:261 contents/ui/SettingsPage.qml:19
 #, kde-format
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: contents/ui/DayPage.qml:21
+#: contents/ui/DayPage.qml:23
 #, kde-format
 msgid "Previous day"
 msgstr "Poprzedni dzień"
 
-#: contents/ui/DayPage.qml:27
+#: contents/ui/DayPage.qml:29
 #, kde-format
 msgid "Next day"
 msgstr "Następny dzień"
 
 #: contents/ui/DayView.qml:105 contents/ui/EventEditorPage.qml:44
 #: contents/ui/EventsCardView.qml:30 contents/ui/IncidenceListView.qml:39
-#: contents/ui/WeekView.qml:153
+#: contents/ui/WeekView.qml:154
 #, kde-format
 msgid "Create Event"
 msgstr "Utwórz wydarzenie"
 
 #: contents/ui/DayView.qml:118 contents/ui/IncidenceListView.qml:39
 #: contents/ui/TodoEditorPage.qml:33 contents/ui/TodosCardView.qml:28
-#: contents/ui/WeekView.qml:160
+#: contents/ui/WeekView.qml:161
 #, kde-format
 msgid "Create Task"
 msgstr "Utwórz zadanie"
@@ -372,7 +372,7 @@ msgstr "Początek:"
 msgid "Start Date"
 msgstr "Data rozpoczęcia"
 
-#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:73
+#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:85
 #, kde-format
 msgid "Start Time"
 msgstr "Czas rozpoczęcia"
@@ -402,12 +402,12 @@ msgstr "Całodniowe"
 msgid "Repeat:"
 msgstr "Powtórz:"
 
-#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:170
+#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:182
 #, kde-format
 msgid "Details"
 msgstr "Szczegóły"
 
-#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:174
+#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:186
 #, kde-format
 msgid "Reminders"
 msgstr "Przypomnienia"
@@ -755,22 +755,22 @@ msgstr "Przypomnij przed wydarzeniem (w minutach)"
 msgid "Add reminder to new events"
 msgstr "Dodawaj przypomnienia do nowych wydarzeń"
 
-#: contents/ui/TodoEditorPage.qml:96
+#: contents/ui/TodoEditorPage.qml:108
 #, kde-format
 msgid "Due:"
 msgstr "Przedawnienie:"
 
-#: contents/ui/TodoEditorPage.qml:104
+#: contents/ui/TodoEditorPage.qml:116
 #, kde-format
 msgid "Due Date"
 msgstr "Data przedawnienia"
 
-#: contents/ui/TodoEditorPage.qml:132
+#: contents/ui/TodoEditorPage.qml:144
 #, kde-format
 msgid "Due Time"
 msgstr "Czas przedawnienia"
 
-#: contents/ui/TodoEditorPage.qml:156
+#: contents/ui/TodoEditorPage.qml:168
 #, kde-format
 msgid "All day:"
 msgstr "Całodniowe:"
@@ -790,17 +790,17 @@ msgstr "Nie zaplanowano żadnych zadań"
 msgid "Task %1 will be deleted"
 msgstr "Zadanie %1 zostanie usunięte"
 
-#: contents/ui/WeekPage.qml:22
+#: contents/ui/WeekPage.qml:23
 #, kde-format
 msgid "Previous week"
 msgstr "Poprzedni tydzień"
 
-#: contents/ui/WeekPage.qml:28
+#: contents/ui/WeekPage.qml:29
 #, kde-format
 msgid "Next week"
 msgstr "Następny tydzień"
 
-#: contents/ui/WeekPage.qml:34
+#: contents/ui/WeekPage.qml:35
 #, kde-format
 msgid "Current Week"
 msgstr "Bieżący tydzień"

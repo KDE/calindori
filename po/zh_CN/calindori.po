@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"POT-Creation-Date: 2026-12-31 01:03+0000\n"
 "PO-Revision-Date: 2024-04-22 15:59\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -159,7 +159,7 @@ msgstr "添加"
 #: contents/ui/AttendeeEditor.qml:128 contents/ui/AttendeePicker.qml:128
 #: contents/ui/CalendarEditor.qml:151 contents/ui/EventEditorPage.qml:232
 #: contents/ui/EventsCardView.qml:117 contents/ui/IncidencePage.qml:83
-#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:222
+#: contents/ui/MessageBoard.qml:48 contents/ui/TodoEditorPage.qml:234
 #: contents/ui/TodosCardView.qml:110
 #, kde-format
 msgid "Cancel"
@@ -243,7 +243,7 @@ msgid "Name:"
 msgstr "姓名："
 
 #: contents/ui/CalendarEditor.qml:107 contents/ui/EventEditorPage.qml:209
-#: contents/ui/TodoEditorPage.qml:199
+#: contents/ui/TodoEditorPage.qml:211
 #, kde-format
 msgid "Save"
 msgstr "保存"
@@ -258,90 +258,90 @@ msgstr "上个月"
 msgid "Next"
 msgstr "下个月"
 
-#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:33
+#: contents/ui/CalendarMonthPage.qml:61 contents/ui/DayPage.qml:35
 #, kde-format
 msgid "Today"
 msgstr "今天"
 
-#: contents/ui/CalendarMonthPage.qml:67 contents/ui/IncidenceListView.qml:30
+#: contents/ui/CalendarMonthPage.qml:69 contents/ui/IncidenceListView.qml:30
 #: contents/ui/TodosCardView.qml:19
 #, kde-format
 msgid "Tasks"
 msgstr "任务"
 
-#: contents/ui/CalendarMonthPage.qml:77 contents/ui/EventsCardView.qml:19
+#: contents/ui/CalendarMonthPage.qml:81 contents/ui/EventsCardView.qml:19
 #: contents/ui/IncidenceListView.qml:30 contents/ui/SettingsPage.qml:88
 #, kde-format
 msgid "Events"
 msgstr "活动"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:54
-#: contents/ui/CalindoriGlobalDrawer.qml:64
+#: contents/ui/CalindoriGlobalDrawer.qml:63
+#: contents/ui/CalindoriGlobalDrawer.qml:73
 #, kde-format
 msgid "Calendar"
 msgstr "日历"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:81
+#: contents/ui/CalindoriGlobalDrawer.qml:90
 #, kde-format
 msgid "Month View"
 msgstr "月视图"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:104
+#: contents/ui/CalindoriGlobalDrawer.qml:114
 #, kde-format
 msgid "Week View"
 msgstr "周视图"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:127
+#: contents/ui/CalindoriGlobalDrawer.qml:138
 #, kde-format
 msgid "Day View"
 msgstr "天视图"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:150
+#: contents/ui/CalindoriGlobalDrawer.qml:162
 #, kde-format
 msgid "Tasks List"
 msgstr "任务列表"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:172
+#: contents/ui/CalindoriGlobalDrawer.qml:185
 #, kde-format
 msgid "Events List"
 msgstr "活动列表"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:198 contents/ui/SettingsPage.qml:50
+#: contents/ui/CalindoriGlobalDrawer.qml:212 contents/ui/SettingsPage.qml:50
 #, kde-format
 msgid "Calendars"
 msgstr "日历"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:229
+#: contents/ui/CalindoriGlobalDrawer.qml:243
 #: contents/ui/ManageCalendarsPage.qml:75
 #, kde-format
 msgid "Calendar %1 has been activated"
 msgstr "日历 %1 已启用"
 
-#: contents/ui/CalindoriGlobalDrawer.qml:247 contents/ui/SettingsPage.qml:19
+#: contents/ui/CalindoriGlobalDrawer.qml:261 contents/ui/SettingsPage.qml:19
 #, kde-format
 msgid "Settings"
 msgstr "设置"
 
-#: contents/ui/DayPage.qml:21
+#: contents/ui/DayPage.qml:23
 #, kde-format
 msgid "Previous day"
 msgstr "前一天"
 
-#: contents/ui/DayPage.qml:27
+#: contents/ui/DayPage.qml:29
 #, kde-format
 msgid "Next day"
 msgstr "下一天"
 
 #: contents/ui/DayView.qml:105 contents/ui/EventEditorPage.qml:44
 #: contents/ui/EventsCardView.qml:30 contents/ui/IncidenceListView.qml:39
-#: contents/ui/WeekView.qml:153
+#: contents/ui/WeekView.qml:154
 #, kde-format
 msgid "Create Event"
 msgstr "创建活动"
 
 #: contents/ui/DayView.qml:118 contents/ui/IncidenceListView.qml:39
 #: contents/ui/TodoEditorPage.qml:33 contents/ui/TodosCardView.qml:28
-#: contents/ui/WeekView.qml:160
+#: contents/ui/WeekView.qml:161
 #, kde-format
 msgid "Create Task"
 msgstr "创建任务"
@@ -361,7 +361,7 @@ msgstr "开始："
 msgid "Start Date"
 msgstr "开始日期"
 
-#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:73
+#: contents/ui/EventEditorPage.qml:78 contents/ui/TodoEditorPage.qml:85
 #, kde-format
 msgid "Start Time"
 msgstr "开始时间"
@@ -391,12 +391,12 @@ msgstr "全天"
 msgid "Repeat:"
 msgstr "重复："
 
-#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:170
+#: contents/ui/EventEditorPage.qml:171 contents/ui/TodoEditorPage.qml:182
 #, kde-format
 msgid "Details"
 msgstr "详细信息"
 
-#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:174
+#: contents/ui/EventEditorPage.qml:175 contents/ui/TodoEditorPage.qml:186
 #, kde-format
 msgid "Reminders"
 msgstr "提醒"
@@ -729,22 +729,22 @@ msgstr "活动开始前提醒时间 (分钟)"
 msgid "Add reminder to new events"
 msgstr "添加提醒到新活动"
 
-#: contents/ui/TodoEditorPage.qml:96
+#: contents/ui/TodoEditorPage.qml:108
 #, kde-format
 msgid "Due:"
 msgstr "截止："
 
-#: contents/ui/TodoEditorPage.qml:104
+#: contents/ui/TodoEditorPage.qml:116
 #, kde-format
 msgid "Due Date"
 msgstr "截止日期"
 
-#: contents/ui/TodoEditorPage.qml:132
+#: contents/ui/TodoEditorPage.qml:144
 #, kde-format
 msgid "Due Time"
 msgstr "截止时间"
 
-#: contents/ui/TodoEditorPage.qml:156
+#: contents/ui/TodoEditorPage.qml:168
 #, kde-format
 msgid "All day:"
 msgstr "全天："
@@ -764,17 +764,17 @@ msgstr "未安排任务"
 msgid "Task %1 will be deleted"
 msgstr "任务 %1 将被删除"
 
-#: contents/ui/WeekPage.qml:22
+#: contents/ui/WeekPage.qml:23
 #, kde-format
 msgid "Previous week"
 msgstr "上一周"
 
-#: contents/ui/WeekPage.qml:28
+#: contents/ui/WeekPage.qml:29
 #, kde-format
 msgid "Next week"
 msgstr "下一周"
 
-#: contents/ui/WeekPage.qml:34
+#: contents/ui/WeekPage.qml:35
 #, kde-format
 msgid "Current Week"
 msgstr "本周"
